@@ -5,3 +5,4 @@
 |http://blog.csdn.net/witnessai1/article/details/52551362|personal blog|markdown|The grammar of the markdown|
 |http://smilejay.com|personal blog|kvm xen|virtualization|
 |http://www.kancloud.cn/thinkphp/github-tips/37873||git github|github秘籍|
+|http://www.kancloud.cn/digest/itfootball-gradle/105792||gradle|Gradle学习系列 |
