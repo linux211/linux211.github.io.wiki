@@ -7,6 +7,7 @@
 |web_link|type|tag|main_content|
 |-|-|-|-|
 |http://blog.51yip.com/category/pgsql||pqsql|postgresql|
+|http://manual.51yip.com/postgresql/||pgsql|postgresql|
 
 |web_link|type|tag|main_content|
 |-|-|-|-|
