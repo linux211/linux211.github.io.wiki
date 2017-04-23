@@ -9,6 +9,12 @@
 |http://blog.51yip.com/category/pgsql||pqsql|postgresql|
 |http://manual.51yip.com/postgresql/||pgsql|postgresql|
 
+## 2、shell
+|web_link|type|tag|main_content|
+|-|-|-|-|
+|http://manual.51yip.com/shell/||shell|shell|
+
+
 |web_link|type|tag|main_content|
 |-|-|-|-|
 |https://galaxy.ansible.com/list|official website|ansible|ansible_examples|
