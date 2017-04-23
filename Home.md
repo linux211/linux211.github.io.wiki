@@ -1,6 +1,5 @@
-* * * * * * * * 1. 
-***
-# [markdown语法手册]：(http://blog.csdn.net/witnessai1/article/details/52551362)
+
+# [markdown语法手册](http://blog.csdn.net/witnessai1/article/details/52551362)
 ## shell 输入密码不回显
 
 ```
