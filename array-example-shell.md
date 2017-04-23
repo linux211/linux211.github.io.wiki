@@ -1,3 +1,4 @@
+```
 #!/bin/bash
 #use array in Bash script
 array1=(Alpha Beta Gamma)
@@ -42,3 +43,4 @@ for i in $(seq 0 $((${#ls_out[@]}-1)))
 do
 	echo "ls_out[${i}] ${ls_out[$i]}"
 done
+```
