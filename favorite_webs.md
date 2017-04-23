@@ -2,7 +2,7 @@
 |web_link|type|tag|main_content|
 |-|-|-|-|
 |http://www.kancloud.cn/thinkphp/github-tips/37873||git github|github秘籍|
-
+|http://www.kancloud.cn/kancloud/how-to-use-github/42191||github|gogithub|
 |web_link|type|tag|main_content|
 |-|-|-|-|
 |https://galaxy.ansible.com/list|official website|ansible|ansible_examples|
