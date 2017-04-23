@@ -1,0 +1,7 @@
+|web_link|type|tag|main_content|
+|-|-|-|-|
+|https://galaxy.ansible.com/list|official website|ansible|ansible_examples|
+|http://smilejay.com/2014/01/linux-delete-blank-line/|personal blog|shell|the way to delete a blank line|
+|http://blog.csdn.net/witnessai1/article/details/52551362|personal blog|markdown|The grammar of the markdown|
+|http://smilejay.com|personal blog|kvm xen|virtualization|
+|http://www.kancloud.cn/thinkphp/github-tips/37873||git github|github秘籍|
