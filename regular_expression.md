@@ -2,7 +2,7 @@
 
 常见的正则表达式解读释义 
 
-又名：写给正在学习前端的女友看的常见正则表达式解读。原文发布于 https://www.zybuluo.com/wddpct/note/728081 。
+又名：写给正在学习前端的女友看的常见正则表达式解读。原文发布于 [regular_expression](https://www.zybuluo.com/wddpct/note/728081) 。
 1. 归纳定义
 2. 保留字符
 2.1 常用的元字符
