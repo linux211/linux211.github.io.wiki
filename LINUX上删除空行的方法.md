@@ -2,10 +2,11 @@ LINUX上删除空行的方法
 01/11/2014MASTER  LEAVE A COMMENT
 在Linux上处理一些数据文件时，有时候需要将其中的空行过滤掉，系统中提供的各种工具都可以完成这个功能。将常用的介绍如下吧：
 1. grep
+```
 grep . data.txt
 grep -v '^$' data.txt
 grep '[^$]' data.txt
-
+```
 2. sed
 sed  '/^$/d' data.txt
 sed '/^\s*$/d' data.txt   #这个命令还可将完全空格、tab等组成的空行删掉。
