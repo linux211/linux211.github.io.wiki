@@ -1,3 +1,5 @@
+
+##理解shell数组
 ```
 #!/bin/bash
 #use array in Bash script
