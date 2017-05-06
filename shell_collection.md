@@ -5,3 +5,5 @@
    `echo "/var/log/audio" |sed 's@\(/.*/\)[^/]\{1,\}/\?@\1@'`
 * * *
    `echo "/etc/rc.d/rc.sysinit" | sed -r 's@(/.*/)[^/]+/?@\1@'`
+
+|环境|DMZ区访问|POD区访问|
