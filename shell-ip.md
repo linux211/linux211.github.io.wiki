@@ -14,3 +14,9 @@ obtain_ip=`ip a |egrep -vw 'lo' |egrep -o '((2[0-4][0-9]|25[0-5]|[01]?[0-9][0-9]
 ip_addr=${obtain_ip%%/*}
 echo $ip_addr
 ```
+### 获取除环回口外的最后一个IP
+```
+obtain_ip=`ip a |egrep -vw 'lo' |egrep -o '((2[0-4][0-9]|25[0-5]|[01]?[0-9][0-9]?)\.){3}(2[0-4][0-9]|25[0-5]|[01]?[0-9][0-9]?)/' `
+ip_addr=`echo $obtain_ip|awk -F "[/ ]" '{print $(NF-1)}'`
+echo $ip_addr
+```
