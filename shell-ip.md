@@ -20,3 +20,28 @@ obtain_ip=`ip a |egrep -vw 'lo' |egrep -o '((2[0-4][0-9]|25[0-5]|[01]?[0-9][0-9]
 ip_addr=`echo $obtain_ip|awk -F "[/ ]" '{print $(NF-1)}'`
 echo $ip_addr
 ```
+### IP和子网掩码的运算
+```
+#!/binsh
+ip="192.168.12.23"
+echo "ip is $ip"
+mask="255.255.0.0"
+echo "mask is $mask"
+aa()
+{
+    local cc=""
+    for i in 1 2 3 4
+    do
+        let "aa = $(echo $1 | cut -d '.' -f $i) & $(echo $2 | cut -d '.' -f $i)"
+        if [ -n "$cc" ]
+        then
+            cc="$cc.$aa"
+        else
+            cc="$aa"
+        fi
+    done
+    echo "$cc"
+}
+dd=$(aa $ip $mask)
+echo "dd $dd"
+```
