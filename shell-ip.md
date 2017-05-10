@@ -26,6 +26,9 @@ ip_addr=`ip a |egrep -vw 'lo'|awk -F"[ /]+" '$NF~/:1$/{print$3}'`
 echo $ip_addr
 ```
 
+### 获取除回环口之外的网卡信息
+`ifconfig |awk '{RS=""}$1!~/lo/{print $0}'`
+
 ### IP和子网掩码的运算
 ```
 #!/binsh
