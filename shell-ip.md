@@ -20,6 +20,12 @@ obtain_ip=`ip a |egrep -vw 'lo' |egrep -o '((2[0-4][0-9]|25[0-5]|[01]?[0-9][0-9]
 ip_addr=`echo $obtain_ip|awk -F "[/ ]" '{print $(NF-1)}'`
 echo $ip_addr
 ```
+### 获取浮动IP
+```
+ip_addr=`ip a |egrep -vw 'lo'|awk -F"[ /]+" '$NF~/:1$/{print$3}'`
+echo $ip_addr
+```
+
 ### IP和子网掩码的运算
 ```
 #!/binsh
