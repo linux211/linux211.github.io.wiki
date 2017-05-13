@@ -4,7 +4,7 @@
 
 获取磁盘分区：
 `parted /dev/sdd print 2>/dev/null|egrep '^[[:space:]]?[1-9][0-9]?'`
-
+## 磁盘分区脚本（本分区脚本会自动搜索主机上未分区磁盘进行分区，第一个分区40G，剩余空间分配给第二个分区，自动挂在并迁移数据/var/log目录和/opt 目录）
 ```
 #!/bin/bash
 getCurPath()
