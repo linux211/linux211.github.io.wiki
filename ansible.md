@@ -8,3 +8,9 @@
 注释：子组会覆盖父组，主机总是覆盖组定义的变量
 ```
 ## [条件测试](http://www.jianshu.com/p/ae74f5f39828)
+
+```通过拼接字符串，来获取接口ip地址
+ {{ hostvars[inventory_hostname]['ansible_' + which_interface]['ipv4']['address'] }}
+获取组中第一个主机的ip地址
+ {{ hostvars[groups['webservers'][0]]['ansible_eth0']['ipv4']['address'] }}
+```
