@@ -7,3 +7,4 @@
 * 角色定义的默认变量(roles/rolesname/defaults/main.yml)
 注释：子组会覆盖父组，主机总是覆盖组定义的变量
 ```
+## [条件测试](http://www.jianshu.com/p/ae74f5f39828)
