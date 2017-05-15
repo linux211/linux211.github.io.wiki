@@ -1,5 +1,5 @@
 ## [ansible入门书籍](http://getansible.com/)
-
+## [github ansible——book](https://github.com/ansible-book)
 ```
 9.变量优先级
 * extra vars(命令中-e)最优先
