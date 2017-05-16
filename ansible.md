@@ -16,3 +16,4 @@
 获取组中第一个主机的ip地址
  {{ hostvars[groups['webservers'][0]]['ansible_eth0']['ipv4']['address'] }}
 ```
+## [模板jinjia2的常见用法](http://www.cnblogs.com/jackchen001/p/6635091.html)
