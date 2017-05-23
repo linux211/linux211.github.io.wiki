@@ -56,3 +56,39 @@ aa()
 dd=$(aa $ip $mask)
 echo "dd $dd"
 ```
+### 判断同网段IP并输出网卡名称
+```
+#!/bin/bash
+pod_gw='100.125.1.4'
+interface=$(ip a|awk -F'[: ]' '$1~/[0-9]+/&&$3!~/lo/{print $3}')
+for if_name in $interface
+do
+ip=`ifconfig $if_name|awk '$1=="inet"&&$3=="netmask"{print $2}'`
+mask=`ifconfig $if_name|awk '$1=="inet"&&$3=="netmask"{print $4}'`
+if [ -z $ip -o -z $mask ];then
+    exit
+fi
+get_segment()
+{
+    local segment=""
+    for i in `seq 4`
+    do
+        let "seg_part = $(echo $1 | cut -d '.' -f $i) & $(echo $2 | cut -d '.' -f $i)"
+        if [ $i == 1 ]
+        then
+            segment="$seg_part"
+        else
+            segment="$segment.$seg_part"
+        fi
+    done
+    echo "$segment"
+}
+
+dd=$(get_segment $ip $mask)
+ff=$(get_segment $pod_gw $mask)
+if [ $dd == $ff ];then
+    echo $if_name
+fi
+done
+
+```
