@@ -33,28 +33,28 @@ echo $ip_addr
 
 ### IP和子网掩码的运算
 ```
-#!/binsh
-ip="192.168.12.23"
-echo "ip is $ip"
-mask="255.255.0.0"
-echo "mask is $mask"
-aa()
+#!/bin/bash
+pod_gw='100.125.1.4'
+interface=$(ip a|awk -F'[: ]' '$1~/[0-9]+/&&$3!~/lo/{print $3}')
+for if_name in $interface
+do
+ip=`ifconfig $if_name|awk -F"[: ]+" '$2=="inet"{if($3=="addr"){print $4 }else if($4=="netmask"){print $3}}'`
+mask=`ifconfig $if_name|awk -F"[: ]+" '$2=="inet"{if($3=="addr"){print $NF }else if($4=="netmask"){print $5}}'`
+if [ -z $ip -o -z $mask ];then
+    exit
+fi
+get_segment()
 {
-    local cc=""
-    for i in 1 2 3 4
-    do
-        let "aa = $(echo $1 | cut -d '.' -f $i) & $(echo $2 | cut -d '.' -f $i)"
-        if [ -n "$cc" ]
-        then
-            cc="$cc.$aa"
-        else
-            cc="$aa"
-        fi
-    done
-    echo "$cc"
+   echo $1 $2 |awk -F '[ .]+' 'BEGIN{OFS="."} END{print and($1,$5),and($2,$6),and($3,$7),and($4,$8)}'
 }
-dd=$(aa $ip $mask)
-echo "dd $dd"
+
+segment=$(get_segment $ip $mask)
+echo $segment
+gw_segment=$(get_segment $pod_gw $mask)
+if [ $segment == $gw_segment ];then
+    echo $if_name
+fi
+done
 ```
 ### 判断同网段IP并输出网卡名称
 ```
