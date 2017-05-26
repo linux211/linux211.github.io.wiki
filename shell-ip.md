@@ -94,3 +94,12 @@ done
 ```
 ### suse获取某网卡IP所在网段
 `ifconfig eth0|grep Mask|awk -F '[ :]+' '{print $4,$8}'|awk -F '[ .]+' 'BEGIN{OFS="."} END{print and($1,$5),and($2,$6),and($3,$7),and($4,$8)}'`
+### 计算IP地址所在的网段
+```
+#!/bin/bash
+get_segment() {
+echo $1 $2 |awk -F '[ .]+' 'BEGIN{OFS="."} END{print and($1,$5),and($2,$6),and($3,$7),and($4,$8)}'
+}
+get_segment $1 $2
+
+```
