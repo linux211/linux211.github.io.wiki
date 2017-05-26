@@ -103,3 +103,5 @@ echo $1 $2 |awk -F '[ .]+' 'BEGIN{OFS="."} END{print and($1,$5),and($2,$6),and($
 get_segment $1 $2
 
 ```
+### 获取eth0网卡的子网掩码（适用于SESE和CentOS）
+`ifconfig eth0|awk -F"[: ]+" '$2=="inet"{if($3=="addr"){print $NF }else if($4=="netmask"){print $5}}'`
