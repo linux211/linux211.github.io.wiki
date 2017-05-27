@@ -7,3 +7,6 @@
    `echo "/etc/rc.d/rc.sysinit" | sed -r 's@(/.*/)[^/]+/?@\1@'`
 
 |环境|DMZ区访问|POD区访问|
+
+### 判断系统类型
+`awk -F'[()]'  '{split($(NF-4),a," ");print a[1]}' /proc/version`
