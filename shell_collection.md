@@ -10,3 +10,5 @@
 
 ### 判断系统类型
 `awk -F'[()]'  '{split($(NF-4),a," ");print a[1]}' /proc/version`
+### 获取系统类型，并以大写显示
+`awk -F'[()]'  '{split($(NF-4),a," ");print toupper(a[1])}' /proc/version`
