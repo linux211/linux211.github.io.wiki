@@ -7,3 +7,4 @@
 ## [ansible Filters使用详解](http://docs.jinkan.org/docs/jinja2/templates.html#builtin-filters)
 ## [ansible simlinux.com](http://www.simlinux.com/books/Ansible-notes.pdf)
 ## [51CTO linux运维趋势](http://os.51cto.com/art/201011/233915.htm)
+## [神奇的script命令](http://www.cnblogs.com/cornell/p/3833955.html)
