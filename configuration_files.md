@@ -1,3 +1,4 @@
+```
 server_tokens off; 
 proxy_buffer_size 16k;
 proxy_buffers 8 32k;
@@ -19,3 +20,4 @@ add_header X-Content-Type-Options "nosniff";
 add_header X-Download-Options "noopen";
 
 add_header X-XSS-Protection "1; mode=block;";
+```
