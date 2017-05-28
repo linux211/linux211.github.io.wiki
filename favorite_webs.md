@@ -23,3 +23,8 @@
 |http://smilejay.com|personal blog|kvm xen|virtualization|
 |http://www.kancloud.cn/digest/itfootball-gradle/105792||gradle|Gradle学习系列 |
 |https://yeasy.gitbooks.io/docker_practice/||docker|docker从入门到实践|
+
+## python
+|web_link|type|tag|main_content|
+|-|-|-|-|
+|http://www.kuqin.com/abyteofpython_cn/|python|python|brief python|
