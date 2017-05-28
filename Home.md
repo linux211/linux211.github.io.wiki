@@ -6,3 +6,4 @@
 ## [百度网盘直接下载助手](http://www.52pojie.cn/thread-573635-1-1.html)
 ## [ansible Filters使用详解](http://docs.jinkan.org/docs/jinja2/templates.html#builtin-filters)
 ## [ansible simlinux.com](http://www.simlinux.com/books/Ansible-notes.pdf)
+## [51CTO linux运维趋势](http://os.51cto.com/art/201011/233915.htm)
