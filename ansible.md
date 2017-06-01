@@ -22,4 +22,5 @@
 
 
 Python加密ansible 用户密码(使用python设置用户的密码)
+
 `python -c 'import crypt; print crypt.crypt("APIGateway@123", "$5$Bs59BYzF$")'`
