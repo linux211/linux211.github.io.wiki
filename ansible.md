@@ -19,3 +19,7 @@
 ## [模板jinjia2的常见用法](http://www.cnblogs.com/jackchen001/p/6635091.html)
 ## [jinjia2 模板书写](http://docs.jinkan.org/docs/jinja2/templates.html)
 ## [模板jinja2常用方法](http://www.cnblogs.com/jackchen001/p/6635091.html)
+
+
+Python加密ansible 用户密码(使用python设置用户的密码)
+`python -c 'import crypt; print crypt.crypt("APIGateway@123", "$5$Bs59BYzF$")'`
