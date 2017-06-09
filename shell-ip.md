@@ -97,8 +97,17 @@ done
 ### 计算IP地址所在的网段
 ```
 #!/bin/bash
-get_segment() {
-echo $1 $2 |awk -F '[ .]+' 'BEGIN{OFS="."} END{print and($1,$5),and($2,$6),and($3,$7),and($4,$8)}'
+get_segment()  
+{
+for i in $1 $2
+do
+    local ip_judge=`echo $i|egrep -o '^((2[0-4][0-9]|25[0-5]|[01]?[0-9][0-9]?)\.){3}(2[0-4][0-9]|25[0-5]|[01]?[0-9][0-9]?)$'`
+    if [ -z $ip_judge ];then
+        echo "$i is an illegal ip address"
+        exit 3
+    fi
+done
+   echo $1 $2 |awk -F '[ .]+' 'BEGIN{OFS="."} END{print and($1,$5),and($2,$6),and($3,$7),and($4,$8)}'
 }
 get_segment $1 $2
 
