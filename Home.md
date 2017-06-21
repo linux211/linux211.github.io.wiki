@@ -8,3 +8,4 @@
 ## [ansible simlinux.com](http://www.simlinux.com/books/Ansible-notes.pdf)
 ## [51CTO linux运维趋势](http://os.51cto.com/art/201011/233915.htm)
 ## [神奇的script命令](http://www.cnblogs.com/cornell/p/3833955.html)
+## [策略性路由]（http://www.jianshu.com/p/813677ee882d）
