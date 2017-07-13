@@ -10,3 +10,4 @@
 ## [神奇的script命令](http://www.cnblogs.com/cornell/p/3833955.html)
 ## [策略性路由](http://www.jianshu.com/p/813677ee882d)
 ## [ansible api开发](http://www.jianshu.com/p/667dabe96f04)
+## [shell中文手册](http://manual.51yip.com/shell/)
