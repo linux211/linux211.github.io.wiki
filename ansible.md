@@ -50,4 +50,13 @@ ansible webserver[0:5]  -m  ping  #属于组webserver的第1到4台机器
 ansible "~(beta|web)\.example\.(com|org)"  -m ping 
 ```
 
+```
+郭波(gwx441205) 15:55
+A. 某个playbook中多处用到
+在执行的shell脚本里导入环境变量：export ANSIBLE_GATHERING=implicit
 
+dmk@I-DMK02-98:/pkg_repo/playbook/DMKTest/1.0.3> cat test_sudo.sh 
+#!/bin/bash
+export ANSIBLE_GATHERING=implicit
+ansible-playbook -i hosts test_sudo.yml -k -K
+```
