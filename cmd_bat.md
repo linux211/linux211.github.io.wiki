@@ -6,3 +6,7 @@ for %%a in (I-APIGW-ASGARD01.xsh  I-APIGW-DB01.xsh  I-APIGW-KFK01.xsh  I-APIGW-K
 cd . > %%a
 )
 ```
+
+
+## 添加永久路由
+`route add -p 172.30.65.47  mask 255.255.255.255       10.65.76.1 `
