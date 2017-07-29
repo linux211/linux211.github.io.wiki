@@ -1,0 +1,1 @@
+https://docs.kali.org/kali-on-arm/install-kali-linux-arm-raspberry-pi
