@@ -12,5 +12,5 @@
 ## [ansible api开发](http://www.jianshu.com/p/667dabe96f04)
 ## [shell中文手册](http://manual.51yip.com/shell/)
 
-
+## [树莓派Pi3设置wifi热点](http://www.jianshu.com/p/1fca72a710d5)
 ## [huawei email](https://email-cn05.huawei.com/owa)
