@@ -14,3 +14,5 @@
 
 ## [树莓派Pi3设置wifi热点](http://www.jianshu.com/p/1fca72a710d5)
 ## [huawei email](https://email-cn05.huawei.com/owa)
+## [huawei email](https://imailcn05.huawei.com/owa/)
+## [iaccess](http://nshelp.huawei.com/ems/iaccess/index.jsp)
