@@ -16,3 +16,4 @@
 ## [huawei email](https://email-cn05.huawei.com/owa)
 ## [huawei email](https://imailcn05.huawei.com/owa/)
 ## [iaccess](http://nshelp.huawei.com/ems/iaccess/index.jsp)
+## [ansible book个人](https://wiki.shileizcc.com/pages/viewpage.action?pageId=17269315)
