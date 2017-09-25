@@ -18,4 +18,4 @@
 ## [iaccess](http://nshelp.huawei.com/ems/iaccess/index.jsp)
 ## [ansible book个人](https://wiki.shileizcc.com/pages/viewpage.action?pageId=17269315)
 ## [tcp协议书籍](https://zhangbinalan.gitbooks.io/protocol/content/)
-## [桌面云](10.65.76.185)
+## [桌面云](10.65.76.185|dmk/AutoDeploy@123)
