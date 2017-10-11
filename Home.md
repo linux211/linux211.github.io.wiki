@@ -20,3 +20,4 @@
 ## [tcp协议书籍](https://zhangbinalan.gitbooks.io/protocol/content/)
 ## [桌面云](10.65.76.185|dmk/AutoDeploy@123)
 ## [frp穿透内网反向代理服务器](https://github.com/fatedier/frp)
+## [frp 穿透内网实例](https://carey.akhack.com/2017/05/22/frp%E5%86%85%E7%BD%91%E7%A9%BF%E9%80%8F/)
