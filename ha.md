@@ -23,3 +23,20 @@ remoteIp={% if hostvars[play_hosts.0].inventory_hostname  == inventory_hostname 
 haArbitrationIP={{ansible_default_ipv4.gateway}}
 itfName={{ansible_default_ipv4.interface}}
 ```
+
+
+
+```
+HAMode 
+double 
+
+NodeName                                 HostName                                 HAVersion                StartTime                HAActive             HAAllResOK           HARunPhase          
+I-APIGW-NGXS02                           I-APIGW-NGXS02                           V100R001C01              2017-10-13 17:43:07      standby              abnormal             Deactived           
+I-APIGW-NGXS01                           I-APIGW-NGXS01                           V100R001C01              2017-10-13 17:45:38      active               normal               Actived             
+
+NodeName                                 ResName                                  ResStatus                ResHAStatus              ResType             
+I-APIGW-NGXS02                           exfloatip                                Stopping                 Normal                   Single_active       
+I-APIGW-NGXS02                           nginx                                    Stopping                 Exception                Single_active       
+I-APIGW-NGXS01                           exfloatip                                Normal                   Normal                   Single_active       
+I-APIGW-NGXS01                           nginx                                    Normal                   Normal                   Single_active     
+```
