@@ -40,3 +40,19 @@ I-APIGW-NGXS02                           nginx                                  
 I-APIGW-NGXS01                           exfloatip                                Normal                   Normal                   Single_active       
 I-APIGW-NGXS01                           nginx                                    Normal                   Normal                   Single_active     
 ```
+
+
+```
+HAMode 
+double 
+
+NodeName                                 HostName                                 HAVersion                StartTime                HAActive             HAAllResOK           HARunPhase          
+I-APIGW-NGXS01                           I-APIGW-NGXS01                           V100R001C01              2017-10-13 17:45:38      active               normal               Actived             
+I-APIGW-NGXS02                           I-APIGW-NGXS02                           V100R001C01              2017-10-13 17:43:07      standby              abnormal             Deactived           
+
+NodeName                                 ResName                                  ResStatus                ResHAStatus              ResType             
+I-APIGW-NGXS01                           exfloatip                                Normal                   Normal                   Single_active       
+I-APIGW-NGXS01                           nginx                                    Normal                   Normal                   Single_active       
+I-APIGW-NGXS02                           exfloatip                                Abnormal                 Normal                   Single_active       
+I-APIGW-NGXS02                           nginx                                    Abnormal                 Exception                Single_active   
+```
