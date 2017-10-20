@@ -23,4 +23,4 @@
 ## [frp 穿透内网实例](https://carey.akhack.com/2017/05/22/frp%E5%86%85%E7%BD%91%E7%A9%BF%E9%80%8F/)
 ## [ssh登录不上排查](https://help.aliyun.com/knowledge_detail/41470.html)
 ## [#092817qaz](https://chinasoftinc.com/owa)
-## [ilearning](http://ilearning.huawei.com/exam/paper.builduserpaperpubliccurr.flow?sid=5579439025031705)
+## [公私钥示意图](http://www.youdzone.com/signature.html）
