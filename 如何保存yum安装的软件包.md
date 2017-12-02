@@ -7,7 +7,9 @@
 ```
 [main]
 cachedir=/var/cache/yum/$basearch/$releasever
+```
 _**keepcache=0**_
+```
 debuglevel=2
 logfile=/var/log/yum.log
 exactarch=1
