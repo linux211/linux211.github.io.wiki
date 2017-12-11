@@ -60,3 +60,19 @@ configure arguments: --prefix=/opt/onframework/nginx --with-ld-opt=-Wl,-rpath,/o
  --add-module=/home/apigateway/apig_openresty_package/openresty-1.11.2.3/../3rdparty/nginx-goodies-nginx-sticky-module-ng-08a395c66e42 
  --with-pcre=/home/apigateway/apig_openresty_package/openresty-1.11.2.3/../3rdparty/pcre-8.39 --with-zlib=/home/apigateway/apig_openresty_package/openresty-1.11.2.3/../3rdparty/zlib-1.2.11
 ```
+## 依赖包
+```
+下载openresty-1.11.2.3.tar.gz
+	https://openresty.org/en/download.html
+下载：nginx_upstream_check_module-master.tar.gz
+	https://github.com/yaoweibin/nginx_upstream_check_module
+下载： nginx-goodies-nginx-sticky-module-ng-08a395c66e42.tar.gz
+	https://bitbucket.org/nginx-goodies/nginx-sticky-module-ng
+下载： zlib-1.2.11.tar.gz
+	http://www.zlib.net/
+下载： openssl-1.0.2k.tar.gz
+	https://www.openssl.org/source/
+下载: pcre-8.39.tar.gz  
+	https://sourceforge.net/projects/pcre/files/pcre/8.41/
+
+```
