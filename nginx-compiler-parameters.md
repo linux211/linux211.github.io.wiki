@@ -76,3 +76,34 @@ configure arguments: --prefix=/opt/onframework/nginx --with-ld-opt=-Wl,-rpath,/o
 	https://sourceforge.net/projects/pcre/files/pcre/8.41/
 
 ```
+## actually configuration
+```
+#!bin/bash
+./configure \
+--prefix=/opt/onframework/nginx \
+--sbin-path=/opt/onframework/nginx/sbin \
+-j2 \
+--with-http_iconv_module \
+--with-luajit \
+--with-openssl=../3rdparty/openssl-1.0.2k \
+--with-http_ssl_module \
+--with-http_realip_module \
+--with-http_addition_module \
+--with-http_sub_module \
+--with-http_dav_module \
+--with-http_flv_module \
+--with-http_gzip_static_module \
+--with-http_random_index_module \
+--with-http_secure_link_module \
+--with-http_stub_status_module \
+--with-mail \
+--with-mail_ssl_module \
+--with-cpp_test_module \
+--with-stream \
+--with-cc-opt="-I/usr/local/include" \
+--with-ld-opt="-L/usr/local/lib64 -L/usr/local/lib -Wl,-rpath,/opt/onframework/nginx/luajit/lib -losscrypto -lstdc++" \
+--add-module="../3rdparty/nginx_upstream_check_module-master" \
+--add-module="../3rdparty/nginx-goodies-nginx-sticky-module-ng-08a395c66e42" \
+--with-pcre="../3rdparty/pcre-8.39" \
+--with-zlib="../3rdparty/zlib-1.2.11"
+```
