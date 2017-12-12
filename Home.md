@@ -28,3 +28,4 @@ apigateway	Mower!123	DolphinHorn!123
 
 ## [python教程](http://blog.51cto.com/5404542/1746674)
 ## [linux密码之加解密](http://www.linuxidc.com/Linux/2015-05/117868.htm)
+## [中软](http://ics.chinasoftosg.com/SignOnServlet)
